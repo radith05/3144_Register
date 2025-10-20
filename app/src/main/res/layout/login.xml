@@ -1,23 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:layout_width="match_parent"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    xmlns:android="http://schemas.android.com/apk/res/android" >
+    android:padding="20dp">
 
     <ImageView
         android:layout_width="100dp"
         android:layout_height="100dp"
+        android:src="@drawable/logoamikom"
         android:layout_gravity="center"
-        android:layout_marginTop="25dp"
         android:layout_marginBottom="20dp"
-        android:src="@drawable/logoamikom"></ImageView>
+        android:layout_marginTop="30dp">
+    </ImageView>
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="UNIVERSITAS AMIKOM YOGYAKARTA"
-        android:textSize="15dp"
-        android:layout_gravity="center">
+        android:layout_gravity="center"
+        android:text="@string/Log"
+        android:textSize="30dp">
     </TextView>
 
     <TextView
@@ -28,26 +30,39 @@
 
     <EditText
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
-
+        android:layout_height="wrap_content"
+        android:hint="Username"
+        android:id="@+id/et_Username">
     </EditText>
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Password">
+        android:text="@string/Pass">
     </TextView>
 
     <EditText
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:id="@+id/et_Pass"
+        android:inputType="textPassword">
     </EditText>
 
     <Button
-        android:layout_width="250dp"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_gravity="center"
-        android:text="Login">
+        android:text="Login"
+        android:id="@+id/btn_login"
+        android:layout_marginTop="20dp">
     </Button>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Daftar"
+        android:id="@+id/btn_daftar">
+    </Button>
+
 
 </LinearLayout>

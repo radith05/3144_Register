@@ -10,7 +10,7 @@ import androidx.appcompat.app.AppCompatActivity
 class Register : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.registrasi)
+        setContentView(R.layout.register)
 
         val et_RegUsername: EditText = findViewById(R.id.et_reg_username)
         val et_RegEmail: EditText = findViewById(R.id.et_reg_email)

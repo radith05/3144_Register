@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme._3144_Login">
         <activity
+            android:name=".Register"
+            android:exported="false" />
+        <activity
             android:name=".Dashboard"
             android:exported="false" />
         <activity
